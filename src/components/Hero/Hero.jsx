@@ -1,5 +1,5 @@
 import "./Hero.css";
-import { TypeAnimation } from "react-type-animation";
+
 
 function Hero() {
   return (
