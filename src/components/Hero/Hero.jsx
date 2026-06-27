@@ -9,19 +9,8 @@ function Hero() {
 
         <h1>Rahul Akkapelli</h1>
 
-        <TypeAnimation
-          sequence={[
-            "Java Developer",
-            2000,
-            "React Developer",
-            2000,
-            "AWS Cloud Enthusiast",
-            2000,
-          ]}
-          wrapper="h2"
-          speed={50}
-          repeat={Infinity}
-        />
+        <h2>Front-End Web Developer</h2>
+         
 
         <p>
           Passionate about building responsive web applications and solving
